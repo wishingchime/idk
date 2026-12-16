@@ -24,7 +24,7 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 
 <div align="center">
 
-[my ata](https://charmsplayroom.atabook.org/) [my straw](https://charmsplayroom.straw.page/)
+[my ata](https://charmsplayroom.atabook.org/)⠀★⠀[my straw](https://charmsplayroom.straw.page/)
 </div>
 
 </td></tr></table>
