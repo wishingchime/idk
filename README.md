@@ -15,7 +15,7 @@
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
-↓ ⠀sign ata and strapg ⠀  <img width="25" src="https://64.media.tumblr.com/8b8e273e20c8b089615e5ee18058587e/b1e70f12f0aab4e2-9f/s1280x1920/ac28a28653cba4658b536855203641790ca0f5df.gifv">
+↓ ⠀sign ata and strapg
 
 </a> 
 
