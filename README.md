@@ -14,7 +14,9 @@
  <p align="center">
  ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 <p align="center">
-ochaco uraraka⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
+charm! ︵ 21 ︵ she/her ︵ autistic
+ <p align="center">
+ochaco uraraka ︵ fictkin
 <p align="center">
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
