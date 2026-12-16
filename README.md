@@ -25,8 +25,7 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 <details>
 <summary>BEFORE YOU INTERACT</summary>
 <p align="center">
-i have horrible memory issues (i genuinely will forget what you've told me in a few hours)
-im frequently paranoid, please be patient with me
+I have horrible memory issues (I genuinely will forget what you've told me in a few hours)⠀⸝⸝⠀I'm frequently paranoid, please be patient with me⠀⸝⸝⠀I'm not an anti or pro/darkship. I do not care about shipcourse and do not want to be included.⠀⸝⸝⠀I possibly have OCD and/or ROCD (religion) PLEASE DO NOT BRING UP CHRISTIANITY UNLESS I DO FIRST(which isnt often at all)!⠀⸝⸝⠀I possibly have OSDD-1B please be patient if my mood or personality shifts and I don't notice, I don't know the signs of who's fronting as it is very hard. I don't even know if I'm a system/collective or not or if I'm imagining it despite the signs I've written down.
 </details>
 <p align="center">
 </p>
