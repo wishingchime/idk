@@ -18,14 +18,7 @@ astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 ↓ ⠀sign ata and strapg
 
 <p align="center">
-  <a href="https://novaliite.atabook.org/">
-<a href="https://mrnovaliite.straw.page"/>
+  [bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
 <p align="center">
-<img width="430" src="https://i.imgur.com/33OlXo3.png">
- 
-<div align="center">
-
-[bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
-</div>
 
 </td></tr></table>
