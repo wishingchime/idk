@@ -12,15 +12,12 @@
   <p align="center">
 
  <p align="center">
- ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
- <p align="center">
  ﹉﹉﹉﹉﹉୨♡୧﹉﹉﹉﹉﹉
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
 ﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍
- <p align="center">
-⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣
+
 
 </a> 
 
