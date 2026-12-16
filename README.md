@@ -24,7 +24,7 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 
 <div align="center">
 
-[bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
+[my ata](https://charmsplayroom.atabook.org/)
 </div>
 
 </td></tr></table>
