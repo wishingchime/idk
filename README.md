@@ -23,7 +23,7 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 
 
 <details>
-<summary>my f/o (husband) !</summary>
+<summary>my dni</summary>
  <p align="center">
 wah
 </details>
