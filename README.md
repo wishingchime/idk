@@ -8,7 +8,7 @@
 <table><tr><td>
 
 <p align="center">
- <img width="90" src="https://i.imgur.com/J0wnFC7.jpeg">
+ <img width="300" src="https://i.imgur.com/J0wnFC7.jpeg">
   <p align="center">
    
  ⑅ . ⠀ novalite⠀ ⠀ ⏔⏔⠀ 19yrs  ⏔⏔⠀ hy  ┊  hym  ᶻ 𝗓 𐰁
