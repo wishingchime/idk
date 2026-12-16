@@ -14,7 +14,7 @@
  <p align="center">
  ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 <p align="center">
-astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
+ochaco uraraka⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
