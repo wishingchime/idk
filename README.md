@@ -11,7 +11,7 @@
  <p align="center">
  ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 <p align="center">
-charm! ⸝⸝ 21 ⸝⸝ she/her ⸝⸝ autistic
+charm! ⸝⸝ 21 ⸝⸝ she/her⠀⸝⸝⠀autistic
 <p align="center">
 memory issues ⸝⸝ paranoid often ⸝⸝ please be patient with me
 <p align="center">
