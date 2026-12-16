@@ -25,7 +25,9 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 <details>
 <summary>BEFORE YOU INTERACT</summary>
 <p align="center">
-x
+i have horrible memory issues (i genuinely will forget what you've told me in a few hours)
+<p align="center">
+im frequently paranoid, please be patient with me
 </details>
 <p align="center">
 </p>
