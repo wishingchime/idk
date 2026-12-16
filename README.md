@@ -20,7 +20,9 @@ astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
   <a href="https://novaliite.atabook.org/">
 <a href="https://mrnovaliite.straw.page"/>
-
+<p align="center">
+<img width="430" src="https://i.imgur.com/33OlXo3.png">
+ 
 <div align="center">
 
 
