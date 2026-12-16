@@ -13,8 +13,6 @@
 <p align="center">
 charm!⠀⸝⸝⠀21⠀⸝⸝⠀she/her⠀⸝⸝⠀autistic
 <p align="center">
-memory issues⠀⸝⸝⠀paranoid often⠀⸝⸝⠀please be patient with me
-<p align="center">
 ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀⸝⸝⠀doubles iwec
 <p align="center">
  </p>
