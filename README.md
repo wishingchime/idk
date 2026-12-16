@@ -15,10 +15,26 @@
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
-↓ ⠀x
+↓ ⠀sign ata and strapg ⠀  <img width="25" src="https://64.media.tumblr.com/8b8e273e20c8b089615e5ee18058587e/b1e70f12f0aab4e2-9f/s1280x1920/ac28a28653cba4658b536855203641790ca0f5df.gifv">
 
 <p align="center">
+  <a href="https://novaliite.atabook.org/">
+</a> 
+  <a href="https://astrozdreamz.straw.page/"/>
+</a> 
+  <a href="https://mrnovaliite.straw.page"/>
+
+</a> 
+
+<div align="center">
+
 [bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
 </div>
 
 </td></tr></table>
+
+  <p align="center">
+  <img width="500" src="https://64.media.tumblr.com/aebeb8f7521ee6fb0557995080ffab1f/2a25a5e1abd64440-ff/s400x600/1100fcbc8ec3a12bf983d567937879e839a11cd4.gifv"/>
+</a>
+
+<br clear="left"/>
