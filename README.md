@@ -13,7 +13,7 @@
 <p align="center">
 charm! ︵ 21 ︵ she/her ︵ autistic
  <p align="center">
-ochaco uraraka fictkin ︵ katsuki bakugo selfshipper of over 7 years, doubles iwec
+ochaco uraraka fictkin ︵ katsuki bakugo selfshipper of over 4 years, doubles iwec
 <p align="center">
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
