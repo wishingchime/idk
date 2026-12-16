@@ -26,3 +26,7 @@ astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
  ⠀ ⠀<p align="center"> ![Visitors](https://api.visitorbadge.io/api/daily?path=https%3A%2F%2Fgithub.com%2Fwishingchime&label=flowers%20grown&labelColor=%23ff81a6&countColor=%23fff6ea&style=plastic&labelStyle=lower)
 
 </td></tr></table>
+
+</a>
+
+<br clear="left"/>
