@@ -13,7 +13,7 @@
 <p align="center">
 charm! ︵ 21 ︵ she/her ︵ autistic
  <p align="center">
-ochaco uraraka ︵ fictkin
+ochaco uraraka ︵ fictkin ︵ katsuki bakugo selfship, doubles iwec
 <p align="center">
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
