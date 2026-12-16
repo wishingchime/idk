@@ -12,11 +12,11 @@
   <p align="center">
 
  <p align="center">
- ﹉﹉﹉﹉﹉୨♡୧﹉﹉﹉﹉﹉
+ ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
-﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍
+୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
 
 </a> 
