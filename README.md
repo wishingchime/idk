@@ -26,9 +26,3 @@ astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 
 
 </td></tr></table>
-
-  <p align="center">
-  <img width="500" src="https://64.media.tumblr.com/aebeb8f7521ee6fb0557995080ffab1f/2a25a5e1abd64440-ff/s400x600/1100fcbc8ec3a12bf983d567937879e839a11cd4.gifv"/>
-</a>
-
-<br clear="left"/>
