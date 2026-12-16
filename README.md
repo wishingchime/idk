@@ -36,7 +36,7 @@ Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
 <details>
 <summary>my iwec</summary>
  <p align="center">
-Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
+Pro/Darkship, Anyone 17-18, Other Ochaco Uraraka Fictkins, Other Katsuki Bakugo Selfshippers
 </details>
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
