@@ -23,8 +23,9 @@ astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
 <img width="430" src="https://i.imgur.com/33OlXo3.png">
  
-<div align="center">
-
-
+[bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
+</div>
 
 </td></tr></table>
+
+<br clear="left"/>
