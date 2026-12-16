@@ -23,7 +23,7 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 
 
 <details>
-<summary>my dni</summary>
+<summary>my dni [you will be blocked]</summary>
 <p align="center">
 Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
 </details>
@@ -34,7 +34,7 @@ Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
 
 
 <details>
-<summary>my iwec</summary>
+<summary>my iwec [you may get blocked]</summary>
  <p align="center">
 Pro/Darkship, Anyone 17-18, Other Ochaco Uraraka Fictkins, Other Katsuki Bakugo Selfshippers
 </details>
