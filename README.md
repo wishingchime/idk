@@ -15,6 +15,8 @@ charm!⠀⸝⸝⠀21⠀⸝⸝⠀she/her⠀⸝⸝⠀autistic
 <p align="center">
 ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀⸝⸝⠀doubles iwec
 <p align="center">
+ ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
+ <p align="center">
  </p>
 
 <div align="center">
@@ -47,7 +49,7 @@ Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
  <p align="center">
 Anti/Pro/Darkship, Anyone 17-18, Other Ochaco Uraraka Fictkins, Other Katsuki Bakugo Selfshippers
 </details>
-୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
+⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣
 
 
 </a> 
