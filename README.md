@@ -24,10 +24,20 @@ ochaco uraraka fictkin⠀⸝⸝⠀katsuki bakugo selfshipper of over 4 years⠀�
 
 <details>
 <summary>my dni</summary>
- <p align="center">
-wah
+<p align="center">
+Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
 </details>
 <p align="center">
+ </p>
+
+<div align="center">
+
+
+<details>
+<summary>my iwec</summary>
+ <p align="center">
+Radqueers, Discourse of any kind, Politics, Pro Harassment, Anyone under 17
+</details>
 ୨୧ ⏔⏔⏔⏔꒰᧔ෆ᧓꒱⏔⏔⏔⏔ ୨୧
 
 
