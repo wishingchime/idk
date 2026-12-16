@@ -11,11 +11,13 @@
  <img width="300" src="https://i.imgur.com/J0wnFC7.jpeg">
   <p align="center">
    
- ⑅ . ⠀ novalite⠀ ⠀ ⏔⏔⠀ 19yrs  ⏔⏔⠀ hy  ┊  hym  ᶻ 𝗓 𐰁
+ ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
+ ﹉﹉﹉﹉﹉୨♡୧﹉﹉﹉﹉﹉
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
-↓ ⠀sign ata and strapg
+﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍﹍
+⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣⌣
 
 </a> 
 
