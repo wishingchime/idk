@@ -15,10 +15,10 @@
 <p align="center">
 astro⠀ fictkin ⠀  fictflect ⠀  copingkin⠀ ꣼
 <p align="center">
-↓ ⠀sign ata and strapg
+↓ ⠀x
 
 <p align="center">
-  [bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
-<p align="center">
+[bfs ata . sign NEOW](https://mrpuzzles.atabook.org/?page=1)
+</div>
 
 </td></tr></table>
