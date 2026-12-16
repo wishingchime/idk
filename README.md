@@ -1,5 +1,5 @@
 
- ⠀ ⠀<p align="center"> ![Visitors](https://api.visitorbadge.io/api/daily?path=https%3A%2F%2Fgithub.com%2Fwishingchime&label=flowers%20grown&labelColor=%23ffcedc&countColor=%23ff81a6&style=flat-square&labelStyle=lower)
+ ⠀ ⠀<p align="center"> ![Visitors](https://api.visitorbadge.io/api/daily?path=https%3A%2F%2Fgithub.com%2Fwishingchime&label=flowers%20grown&labelColor=%23ff81a6&countColor=%23fff6ea&style=plastic&labelStyle=lower)
  
 <p align="center">
 <img width="430" src="https://i.imgur.com/DUKxA3L.png">
